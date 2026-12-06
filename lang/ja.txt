@@ -1,0 +1,98 @@
+# WaldoVeins - 日本語。AI 言語モデルによる翻訳（ベストエフォート）。
+
+en: WaldoVeins
+tr: WaldoVeins
+
+en: Unmined ore patches on {0} (no miner, not all buried by foundation):
+tr: {0} の未採掘の鉱床（採掘機なし、全部が基礎に埋められてはいない）：
+
+en: This planet has no ore veins.
+tr: この惑星には鉱脈がありません。
+
+en: All
+tr: すべて
+
+en: None
+tr: なし
+
+en: In inventory: {0} Holo Beacons, {1} Satellite Substations (one of each per patch)
+tr: インベントリ：ホロビーコン {0} 個、サテライト変電所 {1} 基（鉱床ごとに各 1 つ）
+
+en: Place beacons ({0})
+tr: ビーコンを設置（{0}）
+
+en: Remove beacons ({0})
+tr: ビーコンを撤去（{0}）
+
+en: Close
+tr: 閉じる
+
+en: {0} to mark
+tr: 印付け待ち {0}
+
+en: {0} marked
+tr: 印付け済み {0}
+
+en: {0} buried
+tr: 埋設 {0}
+
+en: {0} mined
+tr: 採掘中 {0}
+
+en:  · 
+tr:  · 
+
+en: WaldoVeins: error, see the BepInEx log.
+tr: WaldoVeins：エラー。BepInEx ログを確認してください。
+
+en: WaldoVeins: Holo Beacon not found.
+tr: WaldoVeins：ホロビーコンが見つかりません。
+
+en: Unmined: {0}
+tr: 未採掘：{0}
+
+en: {0} nodes open, {1} buried
+tr: 鉱脈 {0} 個が露出、{1} 個が埋設
+
+en: {0} nodes
+tr: 鉱脈 {0} 個
+
+en: WaldoVeins: nothing to mark on {0} ({1} patches mined, {2} buried
+tr: WaldoVeins：{0} に印を付ける鉱床はありません（採掘中 {1} 箇所、埋設 {2} 箇所
+
+en: , {0} already marked
+tr: 、印付け済み {0} 箇所
+
+en: , {0} with no free spot
+tr: 、空き場所なし {0} 箇所
+
+en: ).
+tr: ）。
+
+en: WaldoVeins: {0} unmined patches marked on {1}
+tr: WaldoVeins：{1} の未採掘鉱床 {0} 箇所に印を付けました
+
+en: , each with a Satellite Substation ({0})
+tr: 、それぞれにサテライト変電所付き（{0}）
+
+en: ; {0} ghosts wait for Holo Beacons
+tr: 、{0} 個のゴーストがホロビーコンを待っています
+
+en: ; {0} ghosts wait for Satellite Substations
+tr: 、{0} 個のゴーストがサテライト変電所を待っています
+
+en: ; {0} beacons had no room for a substation
+tr: 、{0} 個のビーコンは変電所を置く場所なし
+
+en: ; {0} patches had no free spot
+tr: 、{0} 箇所は空き場所なし
+
+en: .
+tr: 。
+
+en: WaldoVeins: none of this mod's beacons on {0}.
+tr: WaldoVeins：{0} にはこの MOD のビーコンがありません。
+
+en: WaldoVeins: removed {0} beacons and {1} substations on {2}.
+tr: WaldoVeins：{2} のビーコン {0} 個と変電所 {1} 基を撤去しました。
+

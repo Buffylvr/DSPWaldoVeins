@@ -1,0 +1,98 @@
+# WaldoVeins - français. Traduit par un modèle de langage IA, au mieux.
+
+en: WaldoVeins
+tr: WaldoVeins
+
+en: Unmined ore patches on {0} (no miner, not all buried by foundation):
+tr: Gisements non exploités sur {0} (sans extracteur, pas entièrement enfouis sous les fondations) :
+
+en: This planet has no ore veins.
+tr: Cette planète n'a pas de filons.
+
+en: All
+tr: Tout
+
+en: None
+tr: Aucun
+
+en: In inventory: {0} Holo Beacons, {1} Satellite Substations (one of each per patch)
+tr: Dans l'inventaire : {0} balises holographiques, {1} sous-stations satellites (une de chaque par gisement)
+
+en: Place beacons ({0})
+tr: Placer les balises ({0})
+
+en: Remove beacons ({0})
+tr: Retirer les balises ({0})
+
+en: Close
+tr: Fermer
+
+en: {0} to mark
+tr: {0} à marquer
+
+en: {0} marked
+tr: {0} marqués
+
+en: {0} buried
+tr: {0} enfouis
+
+en: {0} mined
+tr: {0} exploités
+
+en:  · 
+tr:  · 
+
+en: WaldoVeins: error, see the BepInEx log.
+tr: WaldoVeins : erreur, voir le journal BepInEx.
+
+en: WaldoVeins: Holo Beacon not found.
+tr: WaldoVeins : balise holographique introuvable.
+
+en: Unmined: {0}
+tr: Non exploité : {0}
+
+en: {0} nodes open, {1} buried
+tr: {0} nœuds libres, {1} enfouis
+
+en: {0} nodes
+tr: {0} nœuds
+
+en: WaldoVeins: nothing to mark on {0} ({1} patches mined, {2} buried
+tr: WaldoVeins : rien à marquer sur {0} ({1} gisements exploités, {2} enfouis
+
+en: , {0} already marked
+tr: , {0} déjà marqués
+
+en: , {0} with no free spot
+tr: , {0} sans place libre
+
+en: ).
+tr: ).
+
+en: WaldoVeins: {0} unmined patches marked on {1}
+tr: WaldoVeins : {0} gisements non exploités marqués sur {1}
+
+en: , each with a Satellite Substation ({0})
+tr: , chacun avec une sous-station satellite ({0})
+
+en: ; {0} ghosts wait for Holo Beacons
+tr: ; {0} fantômes attendent des balises holographiques
+
+en: ; {0} ghosts wait for Satellite Substations
+tr: ; {0} fantômes attendent des sous-stations satellites
+
+en: ; {0} beacons had no room for a substation
+tr: ; {0} balises sans place pour une sous-station
+
+en: ; {0} patches had no free spot
+tr: ; {0} gisements sans place libre
+
+en: .
+tr: .
+
+en: WaldoVeins: none of this mod's beacons on {0}.
+tr: WaldoVeins : aucune balise de ce mod sur {0}.
+
+en: WaldoVeins: removed {0} beacons and {1} substations on {2}.
+tr: WaldoVeins : {0} balises et {1} sous-stations retirées sur {2}.
+

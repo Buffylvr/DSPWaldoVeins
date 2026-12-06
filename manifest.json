@@ -1,0 +1,9 @@
+{
+  "name": "WaldoVeins",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Buffylvr/DSPWaldoVeins",
+  "description": "Where are the unmined ore patches? Marks each one on your current planet with a Holo Beacon showing the ore, powered by a Satellite Substation. Pick ores, place and remove in one click. Ctrl+Shift+V.",
+  "dependencies": [
+    "xiaoye97-BepInEx-5.4.17"
+  ]
+}

@@ -1,0 +1,98 @@
+# WaldoVeins - Deutsch. Von einem KI-Sprachmodell übersetzt, nach bestem Bemühen.
+
+en: WaldoVeins
+tr: WaldoVeins
+
+en: Unmined ore patches on {0} (no miner, not all buried by foundation):
+tr: Unabgebaute Erzvorkommen auf {0} (kein Bergbau, nicht ganz unter Fundament begraben):
+
+en: This planet has no ore veins.
+tr: Dieser Planet hat keine Erzadern.
+
+en: All
+tr: Alle
+
+en: None
+tr: Keine
+
+en: In inventory: {0} Holo Beacons, {1} Satellite Substations (one of each per patch)
+tr: Im Inventar: {0} Holo-Leuchtfeuer, {1} Satelliten-Umspannwerke (je eines pro Vorkommen)
+
+en: Place beacons ({0})
+tr: Leuchtfeuer setzen ({0})
+
+en: Remove beacons ({0})
+tr: Leuchtfeuer entfernen ({0})
+
+en: Close
+tr: Schließen
+
+en: {0} to mark
+tr: {0} zu markieren
+
+en: {0} marked
+tr: {0} markiert
+
+en: {0} buried
+tr: {0} begraben
+
+en: {0} mined
+tr: {0} abgebaut
+
+en:  · 
+tr:  · 
+
+en: WaldoVeins: error, see the BepInEx log.
+tr: WaldoVeins: Fehler, siehe BepInEx-Log.
+
+en: WaldoVeins: Holo Beacon not found.
+tr: WaldoVeins: Holo-Leuchtfeuer nicht gefunden.
+
+en: Unmined: {0}
+tr: Unabgebaut: {0}
+
+en: {0} nodes open, {1} buried
+tr: {0} Knoten frei, {1} begraben
+
+en: {0} nodes
+tr: {0} Knoten
+
+en: WaldoVeins: nothing to mark on {0} ({1} patches mined, {2} buried
+tr: WaldoVeins: nichts zu markieren auf {0} ({1} Vorkommen abgebaut, {2} begraben
+
+en: , {0} already marked
+tr: , {0} schon markiert
+
+en: , {0} with no free spot
+tr: , {0} ohne freien Platz
+
+en: ).
+tr: ).
+
+en: WaldoVeins: {0} unmined patches marked on {1}
+tr: WaldoVeins: {0} unabgebaute Vorkommen auf {1} markiert
+
+en: , each with a Satellite Substation ({0})
+tr: , jeweils mit einem Satelliten-Umspannwerk ({0})
+
+en: ; {0} ghosts wait for Holo Beacons
+tr: ; {0} Geisterbauten warten auf Holo-Leuchtfeuer
+
+en: ; {0} ghosts wait for Satellite Substations
+tr: ; {0} Geisterbauten warten auf Satelliten-Umspannwerke
+
+en: ; {0} beacons had no room for a substation
+tr: ; bei {0} Leuchtfeuern kein Platz für ein Umspannwerk
+
+en: ; {0} patches had no free spot
+tr: ; {0} Vorkommen ohne freien Platz
+
+en: .
+tr: .
+
+en: WaldoVeins: none of this mod's beacons on {0}.
+tr: WaldoVeins: keine Leuchtfeuer dieses Mods auf {0}.
+
+en: WaldoVeins: removed {0} beacons and {1} substations on {2}.
+tr: WaldoVeins: {0} Leuchtfeuer und {1} Umspannwerke auf {2} entfernt.
+

@@ -1,0 +1,98 @@
+# WaldoVeins - español. Traducido por un modelo de lenguaje de IA, lo mejor posible.
+
+en: WaldoVeins
+tr: WaldoVeins
+
+en: Unmined ore patches on {0} (no miner, not all buried by foundation):
+tr: Yacimientos sin explotar en {0} (sin minero, no del todo enterrados bajo cimientos):
+
+en: This planet has no ore veins.
+tr: Este planeta no tiene vetas.
+
+en: All
+tr: Todos
+
+en: None
+tr: Ninguno
+
+en: In inventory: {0} Holo Beacons, {1} Satellite Substations (one of each per patch)
+tr: En el inventario: {0} balizas holográficas, {1} subestaciones satélite (una de cada por yacimiento)
+
+en: Place beacons ({0})
+tr: Colocar balizas ({0})
+
+en: Remove beacons ({0})
+tr: Quitar balizas ({0})
+
+en: Close
+tr: Cerrar
+
+en: {0} to mark
+tr: {0} por marcar
+
+en: {0} marked
+tr: {0} marcados
+
+en: {0} buried
+tr: {0} enterrados
+
+en: {0} mined
+tr: {0} explotados
+
+en:  · 
+tr:  · 
+
+en: WaldoVeins: error, see the BepInEx log.
+tr: WaldoVeins: error, mira el registro de BepInEx.
+
+en: WaldoVeins: Holo Beacon not found.
+tr: WaldoVeins: no se encontró la baliza holográfica.
+
+en: Unmined: {0}
+tr: Sin explotar: {0}
+
+en: {0} nodes open, {1} buried
+tr: {0} nodos libres, {1} enterrados
+
+en: {0} nodes
+tr: {0} nodos
+
+en: WaldoVeins: nothing to mark on {0} ({1} patches mined, {2} buried
+tr: WaldoVeins: nada que marcar en {0} ({1} yacimientos explotados, {2} enterrados
+
+en: , {0} already marked
+tr: , {0} ya marcados
+
+en: , {0} with no free spot
+tr: , {0} sin sitio libre
+
+en: ).
+tr: ).
+
+en: WaldoVeins: {0} unmined patches marked on {1}
+tr: WaldoVeins: {0} yacimientos sin explotar marcados en {1}
+
+en: , each with a Satellite Substation ({0})
+tr: , cada uno con una subestación satélite ({0})
+
+en: ; {0} ghosts wait for Holo Beacons
+tr: ; {0} fantasmas esperan balizas holográficas
+
+en: ; {0} ghosts wait for Satellite Substations
+tr: ; {0} fantasmas esperan subestaciones satélite
+
+en: ; {0} beacons had no room for a substation
+tr: ; {0} balizas sin sitio para una subestación
+
+en: ; {0} patches had no free spot
+tr: ; {0} yacimientos sin sitio libre
+
+en: .
+tr: .
+
+en: WaldoVeins: none of this mod's beacons on {0}.
+tr: WaldoVeins: ninguna baliza de este mod en {0}.
+
+en: WaldoVeins: removed {0} beacons and {1} substations on {2}.
+tr: WaldoVeins: {0} balizas y {1} subestaciones retiradas en {2}.
+

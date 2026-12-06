@@ -1,0 +1,98 @@
+# WaldoVeins - русский. Переведено языковой моделью ИИ, насколько возможно.
+
+en: WaldoVeins
+tr: WaldoVeins
+
+en: Unmined ore patches on {0} (no miner, not all buried by foundation):
+tr: Недобываемые месторождения на {0} (без добытчиков, не целиком погребены под фундаментом):
+
+en: This planet has no ore veins.
+tr: На этой планете нет рудных жил.
+
+en: All
+tr: Все
+
+en: None
+tr: Ни одного
+
+en: In inventory: {0} Holo Beacons, {1} Satellite Substations (one of each per patch)
+tr: В инвентаре: голографических маяков {0}, спутниковых подстанций {1} (по одной на месторождение)
+
+en: Place beacons ({0})
+tr: Поставить маяки ({0})
+
+en: Remove beacons ({0})
+tr: Убрать маяки ({0})
+
+en: Close
+tr: Закрыть
+
+en: {0} to mark
+tr: отметить: {0}
+
+en: {0} marked
+tr: отмечено: {0}
+
+en: {0} buried
+tr: погребено: {0}
+
+en: {0} mined
+tr: добывается: {0}
+
+en:  · 
+tr:  · 
+
+en: WaldoVeins: error, see the BepInEx log.
+tr: WaldoVeins: ошибка, см. журнал BepInEx.
+
+en: WaldoVeins: Holo Beacon not found.
+tr: WaldoVeins: голографический маяк не найден.
+
+en: Unmined: {0}
+tr: Не добывается: {0}
+
+en: {0} nodes open, {1} buried
+tr: открытых узлов: {0}, погребено: {1}
+
+en: {0} nodes
+tr: узлов: {0}
+
+en: WaldoVeins: nothing to mark on {0} ({1} patches mined, {2} buried
+tr: WaldoVeins: на {0} нечего отмечать (добывается месторождений: {1}, погребено: {2}
+
+en: , {0} already marked
+tr: , уже отмечено: {0}
+
+en: , {0} with no free spot
+tr: , без свободного места: {0}
+
+en: ).
+tr: ).
+
+en: WaldoVeins: {0} unmined patches marked on {1}
+tr: WaldoVeins: на {1} отмечено недобываемых месторождений: {0}
+
+en: , each with a Satellite Substation ({0})
+tr: , у каждого спутниковая подстанция ({0})
+
+en: ; {0} ghosts wait for Holo Beacons
+tr: ; призраков ждут голографические маяки: {0}
+
+en: ; {0} ghosts wait for Satellite Substations
+tr: ; призраков, ждущих спутниковые подстанции: {0}
+
+en: ; {0} beacons had no room for a substation
+tr: ; маяков без места для подстанции: {0}
+
+en: ; {0} patches had no free spot
+tr: ; месторождений без свободного места: {0}
+
+en: .
+tr: .
+
+en: WaldoVeins: none of this mod's beacons on {0}.
+tr: WaldoVeins: маяков этого мода на {0} нет.
+
+en: WaldoVeins: removed {0} beacons and {1} substations on {2}.
+tr: WaldoVeins: на {2} убрано маяков: {0}, подстанций: {1}.
+

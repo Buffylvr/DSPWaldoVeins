@@ -1,0 +1,98 @@
+# WaldoVeins - 한국어. AI 언어 모델 번역(최선을 다한 번역).
+
+en: WaldoVeins
+tr: WaldoVeins
+
+en: Unmined ore patches on {0} (no miner, not all buried by foundation):
+tr: {0}의 미채굴 광맥(채굴기 없음, 전부 기초에 묻히지는 않음):
+
+en: This planet has no ore veins.
+tr: 이 행성에는 광맥이 없습니다.
+
+en: All
+tr: 전체
+
+en: None
+tr: 없음
+
+en: In inventory: {0} Holo Beacons, {1} Satellite Substations (one of each per patch)
+tr: 인벤토리: 홀로 비콘 {0}개, 위성 변전소 {1}개 (광맥마다 하나씩)
+
+en: Place beacons ({0})
+tr: 비콘 설치 ({0})
+
+en: Remove beacons ({0})
+tr: 비콘 제거 ({0})
+
+en: Close
+tr: 닫기
+
+en: {0} to mark
+tr: 표시할 곳 {0}
+
+en: {0} marked
+tr: 표시됨 {0}
+
+en: {0} buried
+tr: 묻힘 {0}
+
+en: {0} mined
+tr: 채굴 중 {0}
+
+en:  · 
+tr:  · 
+
+en: WaldoVeins: error, see the BepInEx log.
+tr: WaldoVeins: 오류, BepInEx 로그를 확인하세요.
+
+en: WaldoVeins: Holo Beacon not found.
+tr: WaldoVeins: 홀로 비콘을 찾을 수 없습니다.
+
+en: Unmined: {0}
+tr: 미채굴: {0}
+
+en: {0} nodes open, {1} buried
+tr: 광맥 {0}개 노출, {1}개 묻힘
+
+en: {0} nodes
+tr: 광맥 {0}개
+
+en: WaldoVeins: nothing to mark on {0} ({1} patches mined, {2} buried
+tr: WaldoVeins: {0}에 표시할 광맥이 없습니다(채굴 중 {1}곳, 묻힘 {2}곳
+
+en: , {0} already marked
+tr: , 이미 표시됨 {0}곳
+
+en: , {0} with no free spot
+tr: , 빈자리 없음 {0}곳
+
+en: ).
+tr: ).
+
+en: WaldoVeins: {0} unmined patches marked on {1}
+tr: WaldoVeins: {1}의 미채굴 광맥 {0}곳을 표시했습니다
+
+en: , each with a Satellite Substation ({0})
+tr: , 각각 위성 변전소 포함 ({0})
+
+en: ; {0} ghosts wait for Holo Beacons
+tr: ; 고스트 {0}개가 홀로 비콘을 기다립니다
+
+en: ; {0} ghosts wait for Satellite Substations
+tr: ; 고스트 {0}개가 위성 변전소를 기다립니다
+
+en: ; {0} beacons had no room for a substation
+tr: ; 비콘 {0}개는 변전소 놓을 자리 없음
+
+en: ; {0} patches had no free spot
+tr: ; {0}곳은 빈자리 없음
+
+en: .
+tr: .
+
+en: WaldoVeins: none of this mod's beacons on {0}.
+tr: WaldoVeins: {0}에 이 모드의 비콘이 없습니다.
+
+en: WaldoVeins: removed {0} beacons and {1} substations on {2}.
+tr: WaldoVeins: {2}의 비콘 {0}개와 변전소 {1}개를 제거했습니다.
+
