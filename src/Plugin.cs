@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using BepInEx;
+using HarmonyLib;
 using BepInEx.Configuration;
 using BepInEx.Logging;
 using UnityEngine;
@@ -27,7 +28,7 @@ namespace WaldoVeins
     {
         public const string Guid = "buffylvr.dsp.waldoveins";
         public const string Name = "WaldoVeins";
-        public const string Version = "1.0.0";
+        public const string Version = "1.0.1";
         private const string ZhNote = "\n（中文由 AI 语言模型生成，作者不懂中文。）";
 
         internal const int BeaconItem = 2401;
@@ -58,7 +59,13 @@ namespace WaldoVeins
             uiScale.SettingChanged += (s, e) => UiScale = Mathf.Clamp(uiScale.Value, 0.5f, 3f);
             foreach (string p in skippedOres.Value.Split(','))
                 if (int.TryParse(p.Trim(), out int id)) skipped.Add(id);
+            harmony = new Harmony(Guid);
+            harmony.PatchAll(typeof(EscapeClose));
         }
+
+        private Harmony harmony;
+
+        private void OnDestroy() => harmony?.UnpatchSelf();
 
         internal static bool IsSkipped(int ore) => skipped.Contains(ore);
 

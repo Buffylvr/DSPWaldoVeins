@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1
+- Escape closes the WaldoVeins window first, before any game window.
+
 ## 1.0.0
 - First release: a window (Ctrl+Shift+V) listing every ore on the current planet and its unmined patches.
 - Place marks each unmined patch of the ticked ores with a Holo Beacon showing the ore's icon, plus a Satellite
